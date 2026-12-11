@@ -22,10 +22,28 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smiley Face</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Smiley Face Drawing</h1>
+
+    <canvas id="myCanvas" width="400" height="400">
+    </canvas>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
 
 
 
 ## OUTPUT
+<img width="917" height="687" alt="Screenshot 2026-12-11 220333" src="https://github.com/user-attachments/assets/98c9da3d-b121-4c37-93f6-39458bd8543c" />
 
 
 
