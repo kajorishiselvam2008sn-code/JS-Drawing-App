@@ -23,11 +23,29 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smiley Face</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Smiley Face Drawing</h1>
+
+    <canvas id="myCanvas" width="400" height="400">
+    </canvas>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
 
 
 ## OUTPUT
 
 
+<img width="917" height="687" alt="Screenshot 2026-12-11 220333" src="https://github.com/user-attachments/assets/8fabf80c-cf26-4aa6-bc10-483ffca989ec" />
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
